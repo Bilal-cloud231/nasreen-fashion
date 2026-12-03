@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17241e">
+    <title>Sign in | Nasreen Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="premium.css">
+</head>
+<body class="login-page">
+    <div class="announcement">A MORE PERSONAL WAY TO SHOP · NASREEN FASHION</div>
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="/customer/">Nasreen <span>Fashion</span></a>
+            <a class="login-back" href="/customer/">Return to the collection <span aria-hidden="true">→</span></a>
+        </nav>
+    </header>
+    <main class="login-main">
+        <section class="login-card" aria-labelledby="loginTitle">
+            <span class="section-kicker">YOUR NASREEN ACCOUNT</span>
+            <h1 id="loginTitle">Welcome back.</h1>
+            <p id="loginDescription">Sign in to shop the collection and revisit your orders.</p>
+            <form class="login-form" id="customerAuthForm">
+                <label for="customerEmail">Email address
+                    <input id="customerEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                </label>
+                <label id="passwordField" for="customerPassword">Nasreen account password
+                    <input id="customerPassword" name="password" type="password" autocomplete="current-password" minlength="8" maxlength="72" required>
+                </label>
+                <label id="confirmPasswordField" for="customerConfirmPassword" hidden>Confirm password
+                    <input id="customerConfirmPassword" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" maxlength="72">
+                </label>
+                <button class="checkout-button" id="authSubmit" type="submit">SIGN IN</button>
+                <div class="login-options">
+                    <button class="login-text-button" id="toggleAuthMode" type="button">Create an account</button>
+                    <button class="login-text-button" id="forgotPassword" type="button">Forgot password?</button>
+                </div>
+            </form>
+            <form class="login-form" id="resetPasswordForm" hidden>
+                <label for="newPassword">New Nasreen account password
+                    <input id="newPassword" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="72" required>
+                </label>
+                <label for="confirmNewPassword">Confirm new password
+                    <input id="confirmNewPassword" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" maxlength="72" required>
+                </label>
+                <button class="checkout-button" type="submit">SAVE NEW PASSWORD</button>
+            </form>
+            <p class="login-message" id="loginMessage" role="status" aria-live="polite"></p>
+            <p class="login-footnote">Create a password just for Nasreen Fashion. We never ask for or store your Gmail password. Your account and order details are managed securely by Supabase.</p>
+        </section>
+    </main>
+    <script src="login.js" defer></script>
+</body>
+</html>
